@@ -7,3 +7,6 @@ target/
 *.class
 
 .DS_Store
+
+# Local task data
+/tasks.txt

@@ -195,6 +195,7 @@ public class Main
                                     }
                             default-> System.out.print("Invalid option ");
                         }
+                        }
                 case 4->{
                             System.out.print("Enter new due date (DD-MM-YYYY HH:mm): ");
                             LocalDateTime dd=null;
